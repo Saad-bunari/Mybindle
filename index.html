@@ -23,10 +23,6 @@
         <button
           class="navbar-toggler"
           type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#mainNavbar"
-          aria-controls="mainNavbar"
-          aria-expanded="false"
           aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
@@ -53,6 +49,33 @@
         </div>
       </div>
     </nav>
+
+    <!-- Sidebar for Mobile -->
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <button class="close-btn" id="closeSidebar">&times;</button>
+      </div>
+      <ul class="sidebar-nav">
+        <li class="sidebar-item">
+          <a class="sidebar-link" href="#">Home</a>
+        </li>
+        <li class="sidebar-item">
+          <a class="sidebar-link" href="#">About</a>
+        </li>
+        <li class="sidebar-item">
+          <a class="sidebar-link" href="#">Services</a>
+        </li>
+        <li class="sidebar-item">
+          <a class="sidebar-link" href="#">Contact</a>
+        </li>
+        <li class="sidebar-item mt-3">
+          <a class="btn btn-primary custom-btn" href="#">Get Started</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
     <!-- Hero Section -->
    <section class="hero-section">
