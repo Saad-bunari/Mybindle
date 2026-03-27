@@ -1,0 +1,442 @@
+// Responsive utility styles
+
+// Variables (matching styles.scss)
+$white: #ffffff;
+
+// Responsive
+@media (max-width: 991.98px) {
+  .custom-navbar {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+
+    .navbar-collapse {
+      background: $white;
+      padding: 1rem 0;
+      border-radius: 12px;
+      margin-top: 1rem;
+    }
+
+    .nav-link {
+      margin-left: 0;
+      padding: 0.75rem 0;
+    }
+  }
+
+  .hero-section {
+    text-align: center;
+    padding: 3rem 0;
+
+    .hero-content {
+      margin: 0 auto;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+    }
+
+    .hero-actions {
+      justify-content: center;
+    }
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-text {
+    font-size: 0.95rem;
+  }
+
+  .hero-image img {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-section {
+    .hero-title {
+      font-size: 1.8rem;
+    }
+
+    .hero-text {
+      font-size: 0.9rem;
+    }
+  }
+}
+
+
+@media (max-width: 991.98px) {
+  .connection-section {
+    padding: 90px 0;
+
+    .connection-content {
+      .connection-title {
+        font-size: 40px;
+      }
+
+      .connection-text {
+        font-size: 18px;
+      }
+
+      .connection-option {
+        font-size: 22px;
+      }
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .connection-section {
+    .connection-content {
+      .connection-title {
+        font-size: 32px;
+      }
+
+      .connection-text {
+        font-size: 16px;
+      }
+
+      .connection-option {
+        font-size: 18px;
+        padding: 20px;
+      }
+    }
+  }
+}
+
+
+@media (max-width: 991.98px) {
+  .testimonials-section {
+    padding: 90px 0;
+
+    .testimonials-title {
+      font-size: 42px;
+    }
+
+    .testimonial-text {
+      font-size: 18px;
+    }
+
+    .see-more-btn {
+      min-width: 160px;
+      height: 58px;
+      font-size: 20px;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .testimonials-section {
+    .testimonials-title {
+      font-size: 32px;
+    }
+
+    .testimonial-card {
+      padding: 22px 18px;
+      border-radius: 20px;
+    }
+
+    .testimonial-rating {
+      font-size: 20px;
+    }
+
+    .testimonial-text {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .user-image {
+      width: 46px;
+      height: 46px;
+    }
+
+    .user-name {
+      font-size: 18px;
+    }
+
+    .user-country {
+      font-size: 14px;
+    }
+
+    .see-more-btn {
+      min-width: 145px;
+      height: 54px;
+      font-size: 18px;
+      border-radius: 16px;
+    }
+  }
+}
+
+
+
+@media (max-width: 991.98px) {
+  .donation-section {
+    padding: 90px 0;
+
+    .donation-wrapper {
+      padding: 50px 30px 0;
+    }
+
+    .donation-title {
+      font-size: 46px;
+    }
+
+    .donation-text {
+      font-size: 18px;
+    }
+
+    .donation-images {
+      height: 400px;
+      margin-top: 30px;
+    }
+
+    .mobile-image-small {
+      left: 0;
+      bottom: -40px;
+
+      img {
+        width: 210px;
+      }
+    }
+
+    .mobile-image-large {
+      right: 0;
+      bottom: -20px;
+
+      img {
+        width: 250px;
+      }
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .donation-section {
+    .donation-wrapper {
+      padding: 40px 20px 0;
+      border-radius: 18px;
+    }
+
+    .donation-content {
+      padding-bottom: 30px;
+      text-align: center;
+    }
+
+    .donation-title {
+      font-size: 34px;
+      max-width: 100%;
+    }
+
+    .donation-text {
+      font-size: 16px;
+      max-width: 100%;
+    }
+
+    .donation-btn {
+      min-width: 145px;
+      height: 52px;
+      font-size: 16px;
+    }
+
+    .donation-images {
+      height: 300px;
+      justify-content: center;
+    }
+
+    .mobile-image-small {
+      left: 10px;
+      bottom: -25px;
+
+      img {
+        width: 150px;
+      }
+    }
+
+    .mobile-image-large {
+      right: 10px;
+      bottom: -10px;
+
+      img {
+        width: 180px;
+      }
+    }
+  }
+}
+
+
+
+@media (max-width: 991.98px) {
+  .footer-cta-section {
+    padding: 80px 0 50px;
+
+    .footer-cta-wrapper {
+      padding: 50px 30px 0;
+    }
+
+    .footer-cta-title {
+      font-size: 42px;
+    }
+
+    .footer-cta-text {
+      font-size: 18px;
+    }
+
+    .footer-cta-images {
+      height: 360px;
+      margin-top: 30px;
+    }
+
+    .footer-phone-left {
+      width: 190px;
+      left: 10px;
+    }
+
+    .footer-phone-right {
+      width: 200px;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .footer-cta-section {
+    .footer-cta-wrapper {
+      padding: 40px 20px 0;
+      border-radius: 20px;
+    }
+
+    .footer-cta-content {
+      text-align: center;
+      padding-bottom: 30px;
+    }
+
+    .footer-cta-title {
+      font-size: 34px;
+      max-width: 100%;
+    }
+
+    .footer-cta-text {
+      font-size: 16px;
+      max-width: 100%;
+    }
+
+    .store-buttons {
+      justify-content: center;
+    }
+
+    .store-btn img {
+      height: 48px;
+    }
+
+    .footer-cta-images {
+      height: 280px;
+    }
+
+    .footer-phone-left {
+      width: 140px;
+      left: 10px;
+      bottom: -10px;
+    }
+
+    .footer-phone-right {
+      width: 150px;
+      right: 0;
+      top: 10px;
+    }
+  }
+}
+
+
+
+
+
+// MOBILE RESPONSIVE
+
+@media (max-width: 767px) {
+
+
+.hero-section .hero-title {
+    font-size: 48px !important;
+    padding-top: 8rem;
+}
+
+.hero-image {
+    display: none;
+}
+
+
+.hero-section {
+    height: 650px;
+  
+}
+
+
+.features-section {
+    padding-top: 35px;
+  
+}
+
+.features-section .features-main-title {
+    font-size: 36px;
+   
+}
+
+.connection-section {
+        padding: 0px 0;
+    }
+
+
+    .install-section .install-title {
+    font-size: 46px;
+   
+    padding-top: 20px;
+}
+
+.install-section .step-item {
+    font-size: 33px;
+   
+}
+
+.donation-section {
+        padding: 0px 0;
+    }
+
+
+        .testimonials-section {
+        padding: 33px 0;
+    }
+
+        .footer-cta-section .footer-phone-right {
+        right: 0;
+        top: 76px;
+    }
+
+    .footer-cta-section .footer-phone img {
+    display: block;
+    width: 90%;
+    height: auto;
+}
+
+    .footer-cta-section .footer-phone-left {
+        width: 140px;
+        left: 14px;
+        bottom: 0px;
+    }
+
+    
+
+        .footer-cta-section .footer-cta-wrapper {
+        padding: 30px 20px 0;
+        border-radius: 20px 20px 0px 0px;
+    }
+
+        .footer-cta-section {
+        padding: 0px;
+    }
+
+        .footer-cta-section .footer-cta-images {
+        height: 294px;
+        display: none;
+    }
+}
+
+
